@@ -1,24 +1,82 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 11pt;
-    margin-left: 2em;
-    margin-right: 2em;
+    font-size: 14px;
+    margin: 2em auto;
+    max-width: 700px;
+    padding: 1em;
+    background-color: #fdfdfd;
+    border: 1px solid #ccc;
+    border-radius: 8px;
 }
+.corner-icon {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 40px;
+    height: 40px;
+}
+
+.corner-icon img {
+    width: 100%;
+    height: auto;
+}
+
 h1 {
     color: teal;
 }
+
+p {
+    margin-bottom: 1em;
+}
+
+fieldset {
+    margin-bottom: 1.5em;
+    border: 1px solid #ddd;
+    padding: 1em;
+    border-radius: 6px;
+}
+
+legend {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 1em;
+    overflow: hidden;
+}
+
 label {
     float: left;
-    width: 6em;
-    margin-bottom: 0.5em;
+    width: 12em;
+    font-weight: bold;
 }
-input[type="text"], input[type="email"] {
-    width: 15em;
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: calc(100% - 13em);
+    padding: 0.4em;
     margin-left: 0.5em;
-    margin-bottom: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
 }
-br {
-    clear: both;
+
+input[type="radio"] {
+    margin-right: 0.5em;
 }
+
 #submit {
-    margin-left: 0.5em; }
+    margin-left: 12.5em;
+    padding: 0.5em 1.2em;
+    background-color: teal;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#submit:hover {
+    background-color: darkcyan;
+}
